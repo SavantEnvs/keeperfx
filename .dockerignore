@@ -1,0 +1,6 @@
+# .dockerignore for the commit-image build: the full repo (incl. .git) goes in; only build output stays out.
+mayhem/out/
+*.o
+*.a
+.DS_Store
+*.swp

@@ -1,0 +1,11 @@
+project: savantenvs/keeperfx
+target: rules-cfg
+
+cmds:
+  - cmd: /mayhem/mayhem/out/fuzz_rules_cfg
+    libfuzzer: true
+    timeout: 10
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/rules-cfg/testsuite

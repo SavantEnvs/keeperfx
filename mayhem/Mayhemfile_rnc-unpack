@@ -1,0 +1,11 @@
+project: savantenvs/keeperfx
+target: rnc-unpack
+
+cmds:
+  - cmd: /mayhem/mayhem/out/fuzz_rnc_unpack
+    libfuzzer: true
+    timeout: 10
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/rnc-unpack/testsuite
