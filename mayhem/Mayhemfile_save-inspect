@@ -1,0 +1,11 @@
+project: savantenvs/keeperfx
+target: save-inspect
+
+cmds:
+  - cmd: /mayhem/mayhem/out/fuzz_save_inspect
+    libfuzzer: true
+    timeout: 10
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/save-inspect/testsuite

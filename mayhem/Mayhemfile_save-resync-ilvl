@@ -1,0 +1,11 @@
+project: savantenvs/keeperfx
+target: save-resync-ilvl
+
+cmds:
+  - cmd: /mayhem/mayhem/out/fuzz_save_resync_ilvl
+    libfuzzer: true
+    timeout: 10
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/save-resync-ilvl/testsuite

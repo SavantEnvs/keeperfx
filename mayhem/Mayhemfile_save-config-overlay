@@ -1,0 +1,11 @@
+project: savantenvs/keeperfx
+target: save-config-overlay
+
+cmds:
+  - cmd: /mayhem/mayhem/out/fuzz_save_config_overlay
+    libfuzzer: true
+    timeout: 10
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/save-config-overlay/testsuite
